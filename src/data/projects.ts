@@ -34,6 +34,32 @@ export const projects: Project[] = [
     year: 2024,
     tags: ['ui', 'frontend', 'javascript'],
   },
+  {
+    id: 'aps-sockets',
+    slug: 'aps-sockets',
+    title: {
+      pt: 'Mensageiro Java (Sockets)',
+      en: 'Java Messenger (Sockets)',
+    },
+    shortDescription: {
+      pt: 'Chat desktop em Java com sockets TCP (APS UNIP): conversa em tempo real e geração de relatórios.',
+      en: 'Desktop Java chat over TCP sockets (UNIP APS): real-time messaging and report generation.',
+    },
+    longDescription: {
+      pt: 'Problema: demonstrar comunicação em rede com sockets TCP em um app desktop Java para a APS da UNIP, com chat multi-usuário e troca de relatórios.\n\nSolução: mensageiro Swing em Java puro. Um processo sobe o servidor nas portas 54320 (chat) e 54321 (relatórios); outros clientes conectam em localhost, trocam mensagens e salvam relatórios em texto.\n\nO que eu fiz: servidor multi-thread, clientes Swing, protocolo simples de nome/usuários, serialização de objetos de relatório e persistência em arquivos .txt. Documentei o passo a passo de compilação e execução com dois chats no mesmo PC.\n\nResultados: app desktop jogável/testável localmente (JDK 16+), código e README públicos no GitHub.',
+      en: 'Problem: demonstrate TCP socket networking in a Java desktop app for the UNIP APS, with multi-user chat and report exchange.\n\nSolution: a pure-Java Swing messenger. One process hosts servers on ports 54320 (chat) and 54321 (reports); other clients connect on localhost, exchange messages, and save text reports.\n\nWhat I did: multi-threaded server, Swing clients, a simple name/user protocol, report object serialization, and .txt persistence. Documented compile/run steps for two chats on the same machine.\n\nResults: locally runnable desktop app (JDK 16+), with public code and README on GitHub.',
+    },
+    technologies: ['Java', 'Swing', 'TCP Sockets'],
+    category: 'Backend/API',
+    coverImage: '/projects/aps-sockets-cover.svg',
+    gallery: ['/projects/aps-sockets-cover.svg'],
+    links: {
+      repo: 'https://github.com/MCaetan0/APS_5_SOCKETS',
+    },
+    featured: false,
+    year: 2025,
+    tags: ['backend', 'messaging', 'api', 'ui'],
+  },
 ]
 
 export function getProjectBySlug(slug: string): Project | undefined {
