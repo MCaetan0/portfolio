@@ -8,6 +8,33 @@ import type { FocusProfile } from '../types'
  */
 export const projects: Project[] = [
   {
+    id: 'movieslib',
+    slug: 'movieslib',
+    title: {
+      pt: 'MoviesLib',
+      en: 'MoviesLib',
+    },
+    shortDescription: {
+      pt: 'Catálogo de filmes em React + Vite com busca e detalhes via API da TMDB.',
+      en: 'Movie catalog in React + Vite with search and details powered by the TMDB API.',
+    },
+    longDescription: {
+      pt: 'Problema: consumir uma API pública de filmes e montar uma SPA com listagem, busca e página de detalhes.\n\nSolução: MoviesLib — front em React 19 + Vite, React Router e integração com The Movie Database (TMDB). Home com top rated, busca por query e ficha com orçamento, receita, duração e sinopse.\n\nO que eu fiz: rotas aninhadas, cards reutilizáveis, navbar com formulário de busca, variáveis de ambiente Vite no deploy (Vercel), tratamento de respostas vazias da API e ajuste do formato da api_key para produção.\n\nResultados: app publicado no Vercel, código no GitHub, fluxo completo de descoberta e detalhe de filmes.',
+      en: 'Problem: consume a public movies API and ship an SPA with listing, search, and a detail page.\n\nSolution: MoviesLib — React 19 + Vite front end, React Router, and The Movie Database (TMDB). Home shows top rated titles, search by query, and a detail sheet with budget, revenue, runtime, and overview.\n\nWhat I did: nested routes, reusable cards, navbar search form, Vite env vars on Vercel, empty API response handling, and production api_key query formatting.\n\nResults: live on Vercel, code on GitHub, full discover-and-detail movie flow.',
+    },
+    technologies: ['React', 'Vite', 'React Router', 'TMDB API'],
+    category: 'Web',
+    coverImage: '/projects/movieslib-cover.svg',
+    gallery: ['/projects/movieslib-cover.svg'],
+    links: {
+      demo: 'https://movieslib.vercel.app/',
+      repo: 'https://github.com/MCaetan0/cine_flix',
+    },
+    featured: true,
+    year: 2026,
+    tags: ['react', 'javascript', 'frontend', 'ui', 'api'],
+  },
+  {
     id: 'city-guardian',
     slug: 'city-guardian',
     title: {

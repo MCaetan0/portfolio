@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#0a0a0a"/>
+  <rect y="560" width="960" height="40" fill="#f7d354"/>
+  <circle cx="780" cy="180" r="120" fill="#1a1a1a"/>
+  <circle cx="840" cy="320" r="70" fill="#222222"/>
+  <rect x="720" y="140" width="120" height="80" rx="10" fill="#2a2a2a" stroke="#f7d354" stroke-width="3"/>
+  <path d="M850 170 l40 -12 v44 l-40 -12 z" fill="#f7d354"/>
+  <text x="48" y="100" font-family="monospace" font-size="16" fill="#b8930c">REACT · VITE · TMDB</text>
+  <text x="48" y="260" font-family="Arial Black, sans-serif" font-size="72" fill="#f7d354">MOVIES</text>
+  <text x="48" y="340" font-family="Arial Black, sans-serif" font-size="72" fill="#e8eef5">LIB</text>
+  <text x="48" y="400" font-family="Arial, sans-serif" font-size="24" fill="#a0a0a0">Catálogo · Busca · Detalhes de filmes</text>
+</svg>
