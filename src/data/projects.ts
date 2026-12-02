@@ -38,18 +38,18 @@ export const projects: Project[] = [
     id: 'aps-sockets',
     slug: 'aps-sockets',
     title: {
-      pt: 'Mensageiro Java (Sockets)',
-      en: 'Java Messenger (Sockets)',
+      pt: 'Mensageiro C# (Sockets)',
+      en: 'C# Messenger (Sockets)',
     },
     shortDescription: {
-      pt: 'Chat desktop em Java com sockets TCP (APS UNIP): conversa em tempo real e geração de relatórios.',
-      en: 'Desktop Java chat over TCP sockets (UNIP APS): real-time messaging and report generation.',
+      pt: 'Chat desktop em C# WinForms com sockets TCP (APS UNIP): conversa em tempo real e geração de relatórios.',
+      en: 'Desktop C# WinForms chat over TCP sockets (UNIP APS): real-time messaging and report generation.',
     },
     longDescription: {
-      pt: 'Problema: demonstrar comunicação em rede com sockets TCP em um app desktop Java para a APS da UNIP, com chat multi-usuário e troca de relatórios.\n\nSolução: mensageiro Swing em Java puro. Um processo sobe o servidor nas portas 54320 (chat) e 54321 (relatórios); outros clientes conectam em localhost, trocam mensagens e salvam relatórios em texto.\n\nO que eu fiz: servidor multi-thread, clientes Swing, protocolo simples de nome/usuários, serialização de objetos de relatório e persistência em arquivos .txt. Documentei o passo a passo de compilação e execução com dois chats no mesmo PC.\n\nResultados: app desktop jogável/testável localmente (JDK 16+), código e README públicos no GitHub.',
-      en: 'Problem: demonstrate TCP socket networking in a Java desktop app for the UNIP APS, with multi-user chat and report exchange.\n\nSolution: a pure-Java Swing messenger. One process hosts servers on ports 54320 (chat) and 54321 (reports); other clients connect on localhost, exchange messages, and save text reports.\n\nWhat I did: multi-threaded server, Swing clients, a simple name/user protocol, report object serialization, and .txt persistence. Documented compile/run steps for two chats on the same machine.\n\nResults: locally runnable desktop app (JDK 16+), with public code and README on GitHub.',
+      pt: 'Problema: demonstrar comunicação em rede com sockets TCP em um app desktop para a APS da UNIP, com chat multi-usuário e troca de relatórios.\n\nSolução: mensageiro WinForms em C#/.NET. A primeira instância sobe TcpListener nas portas 54320 (chat) e 54321 (relatórios); outras conectam em localhost, trocam mensagens e salvam relatórios em texto via JSON.\n\nO que eu fiz: reescrevi o projeto original de Java/Swing para C#, com servidor assíncrono (Tasks), clientes WinForms, protocolo de nome/usuários, envio de relatórios e persistência em C:\\Relatorios. Documentei o passo a passo com dotnet run e dois clientes no mesmo PC.\n\nResultados: app desktop testável localmente (.NET 10 / Windows), código e README públicos no GitHub.',
+      en: 'Problem: demonstrate TCP socket networking in a desktop app for the UNIP APS, with multi-user chat and report exchange.\n\nSolution: a C#/.NET WinForms messenger. The first instance hosts TcpListeners on ports 54320 (chat) and 54321 (reports); others connect on localhost, exchange messages, and save text reports via JSON.\n\nWhat I did: rewrote the original Java/Swing project to C#, with an async Task-based server, WinForms clients, a name/user protocol, report sending, and persistence under C:\\Relatorios. Documented dotnet run steps for two clients on the same machine.\n\nResults: locally runnable desktop app (.NET 10 / Windows), with public code and README on GitHub.',
     },
-    technologies: ['Java', 'Swing', 'TCP Sockets'],
+    technologies: ['C#', '.NET', 'WinForms', 'TCP Sockets'],
     category: 'Backend/API',
     coverImage: '/projects/aps-sockets-cover.svg',
     gallery: ['/projects/aps-sockets-cover.svg'],
@@ -58,7 +58,7 @@ export const projects: Project[] = [
     },
     featured: false,
     year: 2025,
-    tags: ['backend', 'messaging', 'api', 'ui'],
+    tags: ['csharp', 'dotnet', 'backend', 'messaging', 'api', 'ui'],
   },
 ]
 
